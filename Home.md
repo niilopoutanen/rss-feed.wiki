@@ -1,1 +1,1 @@
-Welcome to the RSS-Feed wiki!
+This wiki concludes all the basic features of the app.
