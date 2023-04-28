@@ -1,2 +1,2 @@
 * [What is RSS?](whatisrss)
-* [Adding sources](addingsources)
+* [Adding sources](Adding sources)
